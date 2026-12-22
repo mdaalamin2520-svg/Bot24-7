@@ -9,7 +9,7 @@
     "ip": "bestamponly.aternos.me",
     "port": 34569,
     "version": "1.21.11",
-    "try-creative": false
+    "try-creative": true
   },
   "position": {
     "enabled": true,
