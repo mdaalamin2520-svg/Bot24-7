@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Ip:glorysmpnl.aternos.me",
-    "port": 12377,
+    "ip": "Ip:bestamponly.aternos.me",
+    "port": 34569,
     "version": "1.21.11",
     "try-creative": false
   },
